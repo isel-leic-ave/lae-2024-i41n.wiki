@@ -1,6 +1,6 @@
 # Languages and Managed Runtimes 2022 Summer
 
-* [Slack](isel-leic-lae-2024.slack.com) - Use your ISEL email address (e.g. a87956@alunos.isel.pt) and jin the channel of your classroom (e.g. #i41d-miguel)
+* [Slack](https://isel-leic-lae-2024.slack.com) - Use your ISEL email address (e.g. a87956@alunos.isel.pt) and join the channel of your classroom (e.g. #i41d-miguel)
 * [Lessons](lessons)
 * [Evaluation _em português_](evaluation)
 * [Bibliography and Tools](bibliography)
