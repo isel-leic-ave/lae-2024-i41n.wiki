@@ -1,16 +1,59 @@
 **Lessons:**
-* _21-02-2024_ - [Lesson 00 - Presentation](#aula-00)
-* _03-03-2023_ - 
+* _23-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#lesson-01)
+* _26-02-2024_ - [Lesson 02 - Types of Programming Languages. JVM Metadata, Classpath and Java Type System introduction](#lesson-02)
 
-## <a name="aula-00">Lesson 00 - Presentation</a>
+## <a name="lesson-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
+
+_23-02-2024 (G0.08)_
 
 * Bibliography and Lecturing methodology: github and slack.
-* Tools: `javac`, `javap`, `kotlinc`, JDK 17 and gradle.
+* Tools: `javac`, `javap`, `kotlinc`, JDK 17 and `gradle`.
 * Program outline in 3 parts:
   1. Java Type System and Reflection;
   2. Metaprogramming and Performance;
-  3. Iterators versus Sequences (`yield`). Generics and Reified type parameters.
+  3. Lazy processing.
 * Project in 3 parts according to program outline.
+* _Managed Runtime_ or _Execution Environment_ or informally _virtual machine_ (VM) or _runtime_.
+* _Execution Environment_ includes:
+  * Compiler,
+  * Programming languages,
+  * Standard libraries,
+  * Dependency manager (e.g. gradle, maven)
+  * Central Repository (e.g. Maven Central Repository, Nuget, NPM, etc)
+* Examples of languages targeting JVM: Java, kotlin, Scala, Clojure.
+* Examples of languages targeting Node: JavaScript, TypeScript, Kotlin.
+* JVM runs `.class` files with **bytecode**
+* JVM translates **bytecode** to machine code (e.g. IA-32, AMD64, etc depending of the CPU)
+* In Javascript ecosystem modules are deployed in source code i.e. Javascript.
+* Distinguish between Programming Language `<versus>` VM
 
-## <a name="aula-01">Lesson 01 - ....</a>
+## <a name="lesson-02">Lesson 02 - Types of Programming Languages. JVM Metadata, Classpath and Java Type System introduction</a>
+
+_26-02-2024 (G0.08)_
+
+### Programming Languages
+
+* Compiled vs non compiles programming languages
+  * Compilation -> Transalation in compile time. 
+    * Translation occurs only once
+  * Interpretation -> Translation/Interpretation at runtime
+    * Translation occurs each time the program runs
+* The need for Virtual Machines
+  * Reduce the number of needed compilers 
+  * Code portability
+
+***
+
+### Java Virtual Machine
+
+* One file `.class` for each _class_ definition
+* **Metadata**:
+  * _data that provides information about other data_
+  * In a `.class` the metadata provides a **description** and **structure** of a **Type**.
+* Using javap -c -p AppKt.class to inspect **metadata** and **bytecode** definition of class `AppKt`
+* CLASSPATH
+  * e.g. `-cp . - local folder`
+  * e.g. `-cp '.:~/JetBrains/IntelliJIdea2022.2/plugins/Kotlin/lib/*'`
+  * (for windows use ; rather than :)
+***
 
