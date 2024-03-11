@@ -3,6 +3,7 @@
 * _26-02-2024_ - [Lesson 02 - Types of Programming Languages. JVM Metadata, Classpath and Java Type System introduction](#lesson-02)
 * _01-03-2024_ - [Lesson 03 - JVM programs distribution and running](#lesson-03)
 * _04-03-2024_ - [Lesson 04 - Members and static vs instance (non-static)](#lesson-04)
+* _08-03-2024_ - [Lesson 05 - Lesson 05 - Types compatibility](#lesson-05)
 
 ## <a name="lesson-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -94,3 +95,19 @@ _04-03-2024 (G0.08)_
 * **Immutable** values:
   * **constant** value calculated at **compile time**, e.g. Kotlin `const`
   * **immutable**,  yet dynamically initializable
+
+## <a name="lesson-05">Lesson 05 - Types compatibility</a>
+
+_08-03-2024 (G0.08)_
+
+* Class inheritance and interface implementation
+* Polymorphism / dynamic method dispatch
+* At runtime there are always to types to consider in a variable
+  * The variable type - Can be any, including non-concrete types (e.g abstract classes and interfaces)
+  * The underlying object type: must be of a compatible type
+* A type D is compatible with type B if:
+  * D and B are the same type
+  * D is a derived type from B
+  * B is an interface and D is a type that extends or implements B
+
+
