@@ -2,6 +2,7 @@
 * _23-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#lesson-01)
 * _26-02-2024_ - [Lesson 02 - Types of Programming Languages. JVM Metadata, Classpath and Java Type System introduction](#lesson-02)
 * _01-03-2024_ - [Lesson 03 - JVM programs distribution and running](#lesson-03)
+* _04-03-2024_ - [Lesson 04 - Members and static vs instance (non-static)](#lesson-04)
 
 ## <a name="lesson-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -69,3 +70,27 @@ _01-03-2024 (G0.08)_
   * Jar file creation
   * Executable jar file creation including the main class fully qualified name in `META-INF\MANIFEST.MF`
 
+## <a name="lesson-04">Lesson 04 - Members and static vs instance (non-static)</a>
+
+_04-03-2024 (G0.08)_
+
+* _Type System_ - Set of **rules** and principles that specify how types are **defined** and **behave**.
+* Two kinds of types: **Primitive** and **Reference** types.
+* Classes have **Members**
+* **Members** may be: _Fields_ or _Methods_.
+* There are **NO properties** in Java Type System.
+* Using `javap -p StudentPerson.class` to inspect **metadata**
+* The **fully qualified name** of a class includes its _package name_.
+* **Constructor** is a method with the name `<init>` returning void.
+
+
+* Member access syntax: `Receiver.Member`.
+* The **Receiver** is the target of the member access and it is a **Type** (for static members) or an **Object** (for non-static/instance members).
+* JOL - _Java Object Layout_:
+  * `java -jar jol-cli.jar internals -cp ./build/classes pt.isel.SavingsAccount`
+  * (linux replace `;` by `:` on `-cp` (_classpath_))
+* **Object header** = **mark word** (used for hash, locks, GC, etc) + **class word** (class-specific metadata).
+* Fields alignment, reorder and padding gap.
+* **Immutable** values:
+  * **constant** value calculated at **compile time**, e.g. Kotlin `const`
+  * **immutable**,  yet dynamically initializable
