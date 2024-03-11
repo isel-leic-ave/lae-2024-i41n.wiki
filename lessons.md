@@ -1,6 +1,7 @@
 **Lessons:**
 * _23-02-2024_ - [Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node](#lesson-01)
 * _26-02-2024_ - [Lesson 02 - Types of Programming Languages. JVM Metadata, Classpath and Java Type System introduction](#lesson-02)
+* _01-03-2024_ - [Lesson 03 - JVM programs distribution and running](#lesson-03)
 
 ## <a name="lesson-01">Lesson 01 - Introduction and Modern VMs, e.g. JVM, Node</a>
 
@@ -56,4 +57,15 @@ _26-02-2024 (G0.08)_
   * e.g. `-cp '.:~/JetBrains/IntelliJIdea2022.2/plugins/Kotlin/lib/*'`
   * (for windows use ; rather than :)
 ***
+
+
+## <a name="lesson-03">Lesson 03 - JVM programs distribution and running</a>
+
+_01-03-2024 (G0.08)_
+
+* The **fully qualified name** of a class includes its _package name_.
+* In the JVM the types are always used with its full qualified name. 
+* Distributing Java Programs
+  * Jar file creation
+  * Executable jar file creation including the main class fully qualified name in `META-INF\MANIFEST.MF`
 
