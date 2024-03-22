@@ -111,3 +111,37 @@ _08-03-2024 (G0.08)_
   * B is an interface and D is a type that extends or implements B
 
 
+## <a name="aula-06">Lesson 06 - Boxing and Unboxing</a>
+
+_11-03-2024 (G0.08)_
+
+* Static initializer: initializes static fields.
+* Boxing and Unboxing.
+* 
+* Interfaces represent abstract types that cannot be instantiated too.
+* Abstract classes cannot be directly instantiated.
+* 
+* Nested classes.
+* Inner classes: non-static in Java or inner in Kotlin.
+* Override
+* Names collision and Member access ambiguity
+* Methods call resolution
+* Anonymous classes.
+
+
+### Nested, Inner, Abstract classes, Virtual Methods
+* **Nested** classes.
+* **Inner** classes: non-static in Java or `inner` in Kotlin.
+* **Abstract** classes cannot be directly instantiated.
+* **Interfaces** represent **abstract** types that cannot be instantiated too.
+* **Override**
+* Names **collision** and Member access ambiguity
+* Methods call **resolution**: Fields, Methods, and Virtual Methods.
+
+### Anonymous Types
+
+* **Anonymous Classes** in Java
+* **Object Expressions** in Kotlin
+* Resulting types from compilation:
+  * Java: **always** includes a field `this$0` to the outer class (i.e. inner)
+  * Kotlin: **only** includes a field `this$0` if it uses the outer class scope.
